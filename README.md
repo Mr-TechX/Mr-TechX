@@ -42,7 +42,7 @@ FAVORITES   Java · JavaScript · C · C++</pre>
 ### Sistemas, seguridad y hardware
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=git,linux,bash,powershell,android,apple,arduino&perline=8&theme=dark" alt="Git, Linux, terminal, Bash, PowerShell, Android, iOS y Arduino" />
+<img src="https://skillicons.dev/icons?i=git,linux,bash,powershell,apple,arduino&perline=8&theme=dark" alt="Git, Linux, terminal, Bash, PowerShell, iOS y Arduino" />
 </div>
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=557C94)
