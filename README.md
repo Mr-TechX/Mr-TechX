@@ -5,7 +5,7 @@
 <pre>┌──(techx㉿github)-[~]
 └─$ whoami</pre>
 
-<strong>Programador · Desarrollador web · Auditor de seguridad informática · Creador de bots</strong>
+<strong>Ingeniero · Desarrollador · Hacker Ético · Creador de automatizaciones</strong>
 
 [![GitHub followers](https://img.shields.io/github/followers/Mr-TechX?style=for-the-badge&logo=github&logoColor=00FF9C&label=FOLLOW&labelColor=0D1117&color=00FF9C)](https://github.com/Mr-TechX)
 [![TechX Twitter](https://img.shields.io/badge/TechX-@Mr__TechX-0D1117?style=for-the-badge&logo=x&logoColor=00FF9C)](https://twitter.com/Mr__TechX)
