@@ -5,7 +5,7 @@
 <pre>┌──(techx㉿github)-[~]
 └─$ whoami</pre>
 
-<strong>Programador · Desarrollador web · Pentester · Creador de bots</strong>
+<strong>Programador · Desarrollador web · Auditor de seguridad informática · Creador de bots</strong>
 
 [![GitHub followers](https://img.shields.io/github/followers/Mr-TechX?style=for-the-badge&logo=github&logoColor=00FF9C&label=FOLLOW&labelColor=0D1117&color=00FF9C)](https://github.com/Mr-TechX)
 [![TechX Twitter](https://img.shields.io/badge/TechX-@Mr__TechX-0D1117?style=for-the-badge&logo=x&logoColor=00FF9C)](https://twitter.com/Mr__TechX)
@@ -17,6 +17,7 @@
 
 ## $ whoami
 
+**Ing. Sistemas Computacionales**<br>
 Soy programador y desarrollador web, creador de bots para **Discord y Telegram**, y **Auditor de seguridad informatica**. También edito **imagen, video y audio**.
 
 CEO y CTO Fundador de TecnoProjects Security [TPS](https://tecnoprojects-security.vercel.app), una agencia de seguridad informática y desarrollo de proyectos de tecnología.
