@@ -18,14 +18,14 @@
 ## $ whoami
 
 **Ing. Sistemas Computacionales**<br>
-Soy programador y desarrollador web, creador de bots para **Discord y Telegram**, y **Auditor de seguridad informatica**. También edito **imagen, video y audio**.
+Soy Desarrollador, creador de bots y automatizaciones multifuncionales, y **Auditor de seguridad informatica**. También edito **imagen, video y audio**.
 
 CEO y CTO Fundador de TecnoProjects Security [TPS](https://tecnoprojects-security.vercel.app), una agencia de seguridad informática y desarrollo de proyectos de tecnología.
 
 En [TechX en Twitter](https://twitter.com/Mr__TechX) comparto contenido relacionado con programación e informática.<br>En mi [cuenta personal](https://twitter.com/Ulises__Camacho) publico cosas de mi vida cotidiana.
 
 <pre>FOCUS       Web development · Cybersecurity · Automation
-BOT DEV     Discord · Telegram
+BOT DEV     Discord · Telegram · WhatsApp
 CREATIVE    Image · Video · Audio editing
 FAVORITES   Java · JavaScript · C · C++</pre>
 
